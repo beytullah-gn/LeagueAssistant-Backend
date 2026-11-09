@@ -1,0 +1,47 @@
+## Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+## Env
+.env
+
+## Build / Output
+dist/
+build/
+.cache/
+*.zip
+## Directus
+uploads/
+database/
+data/
+tmp/
+
+*.env
+*.env.production
+
+## Database Dumps
+*.sql
+leagueassistant.sql
+*.code-workspace
+
+## OS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+## Logs
+logs/
+*.log
+
+## Coverage
+coverage/
+
+## Reports
+reports/*.latest.json
+
+## Local deployment
+ecosystem.config.cjs
